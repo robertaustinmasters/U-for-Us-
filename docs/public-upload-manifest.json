@@ -1,0 +1,36 @@
+{
+  "project": "U-for-Us Ω Multi-Domain Regenerative Mesh",
+  "repository": "robertaustinmasters/U-for-Us-",
+  "purpose": "Public-safe architecture and implementation scaffold",
+  "prepared_at": "2026-08-12",
+  "included": [
+    "README.md",
+    "conductor/",
+    "knights/",
+    "governance/",
+    "system/modules/",
+    "src/ts/agents/",
+    "src/py/",
+    "src/web/app/",
+    "docs/architecture.md",
+    "docs/public-upload-manifest.json",
+    ".gitignore",
+    ".env.example"
+  ],
+  "excluded": [
+    "API keys and OAuth secrets",
+    "private keys, seed phrases, and passwords",
+    "personal identifying information",
+    "unredacted correspondence or exports",
+    "unverified grant commitments and financial execution logic",
+    "production deployment credentials"
+  ],
+  "review_status": "prepared_for_owner_review",
+  "human_approval_required_before_push": true,
+  "operating_constraints": {
+    "zero_extraction_ceiling": true,
+    "human_final_approval": true,
+    "least_privilege_credentials": true,
+    "auditable_changes": true
+  }
+}

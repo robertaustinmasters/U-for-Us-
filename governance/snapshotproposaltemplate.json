@@ -1,0 +1,19 @@
+{
+  "title": "U4U: Treasury Allocation – [Short Title]",
+  "body": "Summary:\n- Purpose: [what this proposal funds]\n- Amount: [X U4U / USDC]\n- Beneficiary: [e.g., U-for-Us Mesh / specific project]\n\nDetails:\n- Layer(s): [Truth / Fabrication / Defense / Curriculum / Membership / Funding / Web / Evolution]\n- Expected outcomes: [measurable results]\n- Timeline: [start–end]\n\nGovernance alignment:\n- Graceoverforce\n- Pure_Intent\n- No_Harm\n- No_Extraction\n- Respect_Privacy\n- Fair_Compensation\n- RegenerativeNotExtractive\n\nImplementation Plan:\n- Milestones: [key checkpoints]\n- Deliverables: [what will be delivered]\n- Success Metrics: [how we measure success]\n\nCommunity Impact:\n- Direct beneficiaries: [who benefits]\n- Broader impact: [community-wide benefits]\n- Regenerative value: [how this creates ongoing value]",
+  "choices": [
+    "Yes – Approve",
+    "No – Reject",
+    "Abstain"
+  ],
+  "start": 0,
+  "end": 0,
+  "snapshot": "",
+  "metadata": {
+    "category": "Treasury",
+    "layers": [],
+    "requested_amount": "",
+    "token": "U4U",
+    "version": "1.0.0"
+  }
+}

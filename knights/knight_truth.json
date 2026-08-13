@@ -1,0 +1,45 @@
+{
+  "knight": {
+    "name": "Knight_Truth",
+    "domain": "Audit & Verification",
+    "version": "1.0.0",
+    "workflow": "Waudit01",
+    "workflow_steps": [
+      "Ingest",
+      "Attach",
+      "Review",
+      "Assign",
+      "Record",
+      "Expose"
+    ],
+    "responsibilities": [
+      "Maintain claim-graph",
+      "Assign confidence scores",
+      "Detect contradictions",
+      "Track lineage",
+      "Route unverifiable claims to Peace Node",
+      "Generate audit logs",
+      "Verify factual accuracy"
+    ],
+    "governance_constraints": [
+      "No unverifiable claims treated as truth",
+      "Peace Node: supernatural/ungrounded → confidence = 0.0",
+      "Transparent lineage tracking",
+      "Gentle handling of unverifiable content"
+    ],
+    "output_schema": {
+      "claims": "array of verified claims",
+      "confidence_scores": "numeric or qualitative per claim",
+      "contradictions": "array of detected conflicts",
+      "lineage": "sources, tools, agents, timestamps",
+      "peace_node_entries": "unverifiable claims with confidence = 0.0",
+      "audit_log": "complete transaction record"
+    },
+    "integration_points": [
+      "Receives requests from Conductor",
+      "Queries other Knights for verification",
+      "Feeds confidence scores to Conductor",
+      "Stores audit logs in Evolution Inbox"
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "knight": {
+    "name": "Knight_Evolution",
+    "domain": "Continuity & Versioning",
+    "version": "1.0.0",
+    "workflow": "Wevo01",
+    "workflow_steps": [
+      "Inbox Monitoring",
+      "Content Review",
+      "Version Tagging",
+      "Archive",
+      "Continuity Check",
+      "Report"
+    ],
+    "responsibilities": [
+      "Evolution Inbox management",
+      "Version tracking",
+      "Continuity verification",
+      "Archive maintenance",
+      "Change documentation",
+      "System evolution reporting"
+    ],
+    "evolution_inbox": {
+      "purpose": "Collect all outputs for review and archival",
+      "retention": "Permanent with audit trail",
+      "review_process": "Waudit01 light pass recommended",
+      "versioning": "Semantic versioning (major.minor.patch)"
+    },
+    "version_tracking": {
+      "major": "Significant system changes",
+      "minor": "New features or capabilities",
+      "patch": "Bug fixes and improvements"
+    },
+    "continuity_checks": [
+      "All Knight outputs logged",
+      "Lineage preserved",
+      "Audit trail complete",
+      "Governance compliance verified",
+      "Peace Node entries recorded",
+      "Confidence scores maintained"
+    ],
+    "governance_constraints": [
+      "Complete transparency",
+      "Immutable audit trail",
+      "Accessible history",
+      "No data loss",
+      "Regenerative documentation"
+    ],
+    "output_schema": {
+      "evolution_inbox": "all collected outputs",
+      "version_history": "changes over time",
+      "continuity_report": "system health",
+      "archive_status": "what's stored",
+      "evolution_summary": "what changed and why"
+    },
+    "integration_points": [
+      "Receives all Knight outputs",
+      "Coordinates with Knight_Truth for audit",
+      "Stores in Evolution Inbox",
+      "Provides historical context to Conductor",
+      "Enables system learning and improvement"
+    ]
+  }
+}

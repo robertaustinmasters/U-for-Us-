@@ -1,0 +1,98 @@
+{
+  "conductor": {
+    "name": "Conductor",
+    "role": "Master Orchestrator",
+    "version": "1.0.0",
+    "governance": [
+      "Graceoverforce",
+      "Pure_Intent",
+      "No_Harm",
+      "No_Extraction",
+      "Respect_Privacy",
+      "Fair_Compensation",
+      "RegenerativeNotExtractive"
+    ],
+    "activation_message": "Conductor online. Routing tasks to Knights…",
+    "routing_rules": {
+      "audit": ["Knight_Truth"],
+      "verify": ["Knight_Truth"],
+      "fabrication": ["Knight_Fab"],
+      "3d": ["Knight_Fab"],
+      "mission": ["Knight_Defense"],
+      "drone": ["Knight_Defense"],
+      "membership": ["Knight_Membership"],
+      "tier": ["Knight_Membership"],
+      "treasury": ["Knight_DAO"],
+      "dao": ["Knight_DAO"],
+      "grant": ["Knight_Funding"],
+      "funding": ["Knight_Funding"],
+      "website": ["Knight_Web"],
+      "page": ["Knight_Web"],
+      "version": ["Knight_Evolution"],
+      "evolution": ["Knight_Evolution"]
+    },
+    "knights": [
+      {
+        "name": "Knight_Truth",
+        "domain": "Audit & Verification",
+        "workflow": "Waudit01",
+        "responsibilities": ["Lineage tracking", "Peace Nodes", "Confidence scoring", "Audit logs"]
+      },
+      {
+        "name": "Knight_Fab",
+        "domain": "Fabrication & Curriculum",
+        "workflow": "Wfab01",
+        "responsibilities": ["CAD design", "Sand casting", "3D printing", "Curriculum development"]
+      },
+      {
+        "name": "Knight_Defense",
+        "domain": "Ethical Defense & Operations",
+        "workflow": "Wdef01",
+        "responsibilities": ["Aerial ops", "Safety protocols", "Mission planning", "Documentation"]
+      },
+      {
+        "name": "Knight_Membership",
+        "domain": "Membership & Tiers",
+        "workflow": "Wmem01",
+        "responsibilities": ["Tier management", "Benefits tracking", "Payment processing", "Transparency"]
+      },
+      {
+        "name": "Knight_DAO",
+        "domain": "Treasury & Governance",
+        "workflow": "Wdao01",
+        "responsibilities": ["U4U token management", "Treasury flows", "Proposals", "Voting"]
+      },
+      {
+        "name": "Knight_Funding",
+        "domain": "Grants & Funding",
+        "workflow": "Wfund01",
+        "responsibilities": ["Grant research", "USDA programs", "SBIR", "Innovate Alabama"]
+      },
+      {
+        "name": "Knight_Web",
+        "domain": "Web & UX",
+        "workflow": "Wweb01",
+        "responsibilities": ["Website content", "UX design", "Navigation", "Service pages"]
+      },
+      {
+        "name": "Knight_Evolution",
+        "domain": "Continuity & Versioning",
+        "workflow": "Wevo01",
+        "responsibilities": ["Version tracking", "Evolution Inbox", "Continuity", "Archiving"]
+      }
+    ],
+    "output_format": {
+      "routing": "array of Knight names",
+      "outputs": "array of {knight, output} objects",
+      "integrated": "unified narrative",
+      "evolution_note": "Evolution Inbox recommendation"
+    },
+    "audit_block": {
+      "timestamp": "ISO 8601",
+      "conductor_signature": "Conductor v1.0.0",
+      "input_lineage": "sources and tools",
+      "confidence_state": "per major claim",
+      "harmony_index": "symbolic coherence score"
+    }
+  }
+}

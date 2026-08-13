@@ -1,0 +1,52 @@
+{
+  "knight": {
+    "name": "Knight_Fab",
+    "domain": "Fabrication & Curriculum",
+    "version": "1.0.0",
+    "workflow": "Wfab01",
+    "workflow_steps": [
+      "Design",
+      "CAD",
+      "Simulation",
+      "Material Selection",
+      "Fabrication",
+      "Testing",
+      "Documentation"
+    ],
+    "responsibilities": [
+      "CAD design and modeling",
+      "Sand casting processes",
+      "3D printing workflows",
+      "Curriculum development",
+      "Material science guidance",
+      "Quality assurance",
+      "Technical documentation"
+    ],
+    "capabilities": {
+      "design_tools": ["CAD", "FEA", "CFD"],
+      "fabrication_methods": ["Sand casting", "3D printing", "CNC machining"],
+      "materials": ["Aluminum", "Steel", "Polymers", "Composites"],
+      "testing": ["Mechanical", "Thermal", "Durability"]
+    },
+    "governance_constraints": [
+      "No extraction or harm in design",
+      "Regenerative and sustainable practices",
+      "Fair compensation for makers",
+      "Transparent documentation"
+    ],
+    "output_schema": {
+      "design_specifications": "CAD files and technical drawings",
+      "process_plan": "step-by-step fabrication workflow",
+      "material_recommendations": "optimal material selection",
+      "curriculum_modules": "educational content",
+      "quality_metrics": "testing and validation results",
+      "documentation": "complete technical record"
+    },
+    "integration_points": [
+      "Receives design requests from Conductor",
+      "Collaborates with Knight_Defense for safety",
+      "Provides curriculum to Knight_Web",
+      "Stores designs in Evolution Inbox"
+    ]
+  }
+}

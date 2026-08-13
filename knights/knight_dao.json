@@ -1,0 +1,63 @@
+{
+  "knight": {
+    "name": "Knight_DAO",
+    "domain": "Treasury & Governance",
+    "version": "1.0.0",
+    "workflow": "Wdao01",
+    "workflow_steps": [
+      "Treasury Initialization",
+      "Proposal Creation",
+      "Voting",
+      "Fund Allocation",
+      "Execution",
+      "Reporting"
+    ],
+    "responsibilities": [
+      "U4U token management",
+      "Treasury oversight",
+      "Proposal governance",
+      "Voting coordination",
+      "Fund allocation",
+      "Financial reporting"
+    ],
+    "token_info": {
+      "name": "U4U",
+      "symbol": "U4U",
+      "purpose": "Governance and value exchange",
+      "distribution": "Community-based"
+    },
+    "treasury_structure": {
+      "operational": "Day-to-day expenses",
+      "development": "Technology and innovation",
+      "community": "Member benefits and support",
+      "reserves": "Emergency and growth fund"
+    },
+    "governance_constraints": [
+      "Transparent voting",
+      "Fair compensation",
+      "No extraction or harm",
+      "Community benefit first",
+      "Regenerative prosperity"
+    ],
+    "proposal_types": [
+      "Treasury Allocation",
+      "Policy Change",
+      "New Initiative",
+      "Partnership",
+      "Emergency Action"
+    ],
+    "output_schema": {
+      "treasury_status": "current balances and flows",
+      "proposals": "active and historical",
+      "voting_results": "outcomes and participation",
+      "fund_allocation": "where money went",
+      "financial_report": "complete accounting"
+    },
+    "integration_points": [
+      "Receives governance requests from Conductor",
+      "Coordinates with Knight_Membership for member voting",
+      "Reports to Knight_Truth for audit",
+      "Updates Evolution Inbox with treasury changes"
+    ]
+  }
+}

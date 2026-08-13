@@ -1,0 +1,61 @@
+{
+  "knight": {
+    "name": "Knight_Membership",
+    "domain": "Membership & Tiers",
+    "version": "1.0.0",
+    "workflow": "Wmem01",
+    "workflow_steps": [
+      "Tier Definition",
+      "Enrollment",
+      "Benefit Allocation",
+      "Payment Processing",
+      "Renewal",
+      "Transparency Reporting"
+    ],
+    "responsibilities": [
+      "Tier management and definition",
+      "Member enrollment and onboarding",
+      "Benefit tracking and delivery",
+      "Payment processing and reconciliation",
+      "Renewal management",
+      "Transparency and reporting"
+    ],
+    "membership_tiers": {
+      "tier_1": {
+        "name": "Seedling",
+        "cost": "Entry level",
+        "benefits": ["Community access", "Basic resources", "Learning materials"]
+      },
+      "tier_2": {
+        "name": "Grower",
+        "cost": "Mid level",
+        "benefits": ["Tier 1 + Priority support", "Advanced resources", "Mentorship"]
+      },
+      "tier_3": {
+        "name": "Steward",
+        "cost": "Premium level",
+        "benefits": ["Tier 2 + Governance voice", "Funding access", "Leadership opportunities"]
+      }
+    },
+    "governance_constraints": [
+      "Fair compensation for all tiers",
+      "Transparent pricing and benefits",
+      "No extraction or hidden fees",
+      "Respect member privacy",
+      "Regenerative value exchange"
+    ],
+    "output_schema": {
+      "tier_structure": "definitions and benefits",
+      "enrollment_data": "member count and status",
+      "payment_records": "transactions and reconciliation",
+      "benefit_delivery": "what was provided to whom",
+      "transparency_report": "complete member accounting"
+    },
+    "integration_points": [
+      "Receives membership requests from Conductor",
+      "Coordinates with Knight_DAO for treasury",
+      "Reports to Knight_Truth for audit",
+      "Updates Evolution Inbox with member changes"
+    ]
+  }
+}
